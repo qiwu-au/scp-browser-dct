@@ -8,7 +8,7 @@ Single-cell proteomics (SCP-MS) of mouse distal convoluted tubule (DCT) cells on
 
 ### Experiment
 
-- **Diets:** control diet or zero-K diet for 4 days.
+- **Diets:** control diet or zero-K diet for 5 days.
 - **Mice:** one pool of three parvalbumin-eGFP mice per condition. Condition and pool cannot be separated, and cells are not animal-level replicates.
 - **Sort plates:** the cells of each pool were sorted onto two plates (P1, P2). Plates are technical, not biological, replicates.
 - **Search:** the runs of both conditions were searched together in one Spectronaut search (library-free; 1% precursor and protein FDR; cross-run normalization over all runs; no imputation). A protein group is therefore the same in both conditions.

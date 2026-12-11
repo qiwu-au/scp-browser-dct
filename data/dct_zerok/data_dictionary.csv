@@ -1,6 +1,6 @@
 file,column,definition,source
 cell_metadata.csv,cell_id,Spectronaut column name of the cell (run name),"analysis object (702 cells x 5,953 proteins; intensities, UMAP)"
-"cell_metadata.csv, cell_qc.csv",condition,diet of the pooled mice: Control or Zero-K (zero-potassium diet for 4 days),"analysis object (702 cells x 5,953 proteins; intensities, UMAP)"
+"cell_metadata.csv, cell_qc.csv",condition,diet of the pooled mice: Control or Zero-K (zero-potassium diet for 5 days),"analysis object (702 cells x 5,953 proteins; intensities, UMAP)"
 "cell_metadata.csv, cell_qc.csv","sort_plate, well","sort plate (P1 or P2) of the pooled cells and well number (1-384); plates are technical, not biological, replicates",parsed from cell_id
 "cell_metadata.csv, umap.csv","UMAP1, UMAP2","UMAP of the neighbour graph of this condition (k = 10, 20 PCs)","analysis object (702 cells x 5,953 proteins; intensities, UMAP)"
 "cell_metadata.csv, umap.csv, cell_qc.csv, protein_summary.csv",cell_type,"label of the cell's Leiden 1.0 cluster: DCT1, DCT2 or 'DCT, subtype not resolved' (clusters without marker support)",cell-type annotation (Leiden 1.0 clusters; DCT marker list)

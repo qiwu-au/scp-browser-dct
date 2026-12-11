@@ -13,7 +13,7 @@ default_protein: Slc12a3
 min_proteins_per_cell: 100
 intro: >-
   Single-cell proteomics (SCP-MS) of distal convoluted tubule (DCT) cells sorted from parvalbumin-eGFP
-  mice after 4 days on a zero-potassium (zero-K) diet (one pool of three mice). Choose cell types in the
+  mice after 5 days on a zero-potassium (zero-K) diet (one pool of three mice). Choose cell types in the
   sidebar; the pages on the left show protein detection by cell type, single proteins, the UMAP, marker
   dotplots, per-cell QC and downloads.
 
